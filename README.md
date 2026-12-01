@@ -66,7 +66,7 @@ rmf-ato-sample-package/
 
 ## How to review
 
-Start with `docs/system-security-plan.md`, then the control implementation matrix, the POA&M, the risk assessment summary, and the continuous monitoring plan. The CSV in `docs/poam.csv` is intended to be opened in a spreadsheet or ingested by simple tracking scripts (see the companion `grc-automation-scripts` portfolio repository).
+Start with `docs/system-security-plan.md`, then the control implementation matrix, the POA&M, the risk assessment summary, and the continuous monitoring plan. The CSV in `docs/poam.csv` is intended to be opened in a spreadsheet or ingested by simple tracking scripts (see [`Security-Scripts/python/grc-automation`](https://github.com/WilliamMace/Security-Scripts/tree/main/python/grc-automation)).
 
 ## License
 
